@@ -1,20 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Congling Tang — Portfolio</title>
-<meta name="description" content="Personal site and project catalog.">
+<meta name="description" content="Robotics and mechatronics projects by Congling Tang.">
+<script src="theme.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<!-- ============ NAV — same block copy-pasted on every page ============ -->
-<header class="wrap">
-  <div class="nav-row">
+<header>
+  <div class="wrap nav-row">
     <a class="mark" href="index.html">Congling Tang</a>
     <nav>
       <a href="index.html" class="active">About</a>
@@ -24,127 +23,147 @@
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <!-- ============ ABOUT ============ -->
-  <section id="about">
+  <!-- ============ ABOUT / HERO ============ -->
+  <section class="hero" id="about"><div class="wrap">
     <p class="role-line">Robotics / Mechatronics Learner</p>
     <h1>Welcome!</h1>
     <p>
-      I'm Congling Tang — interested in robotics, autonomous systems, and the
-      overlap between mechanical design, electronics, and control. This
-      site is a running catalog of what I've built.
+      I'm Congling Tang — interested in robot learning, autonomous systems, and the
+      overlap between mechanical design, electronics, and control. This site is
+      a running catalog of what I've built.
     </p>
-    <p>
-
-    <div class="stack">
-      <div class="label">Tools &amp; skills</div>
-      <div class="chips">
-        <span>SolidWorks</span>
-        <span>Fusion 360</span>
-        <span>3D printing</span>
-        <span>Soldering</span>
-        <span>C / C++</span>
-        <span>Python</span>
-        <span>PLC</span>
-        <span>Arduino</span>
-        <span>Raspberry Pi</span>
-        <span>NVIDIA Jetson</span>
-        <span>ROS</span>
-        <span>MATLAB</span>
-        <span>Linux</span>
-        <span>Git</span>        
-      </div>
+    <div class="cta">
+      <a class="btn fill" href="#projects">See my work</a>
+      <a class="btn line" href="#contact">Get in touch</a>
     </div>
+  </div></section>
 
-    <div class="links-row">
-      <a href="https://github.com/Allen-ENGI" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:congling.tang@duke.edu" target="_blank" rel="noopener">Email</a>
-      <a href="https://www.linkedin.com/in/conglingtang/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS PREVIEW — shows a couple, links to the full page ============ -->
-  <section id="projects">
-    <div class="section-head">
-      <h2>Recent projects</h2>
+  <!-- ============ PROJECTS — shows the list, links to the full page ============ -->
+  <section id="projects"><div class="wrap">
+    <div class="sec-head">
+      <h2>Selected work</h2>
       <span class="count" id="project-count"></span>
     </div>
-    <div id="project-list"></div>
-    <div class="empty-note" id="empty-note" style="display:none;">Coming soon — project write-ups are in progress.</div>
-    <p class="empty-note" id="more-note" style="display:none;">More projects coming soon.</p>
+    <div class="grid" id="project-list"></div>
+    <p class="empty-note" id="empty-note" style="display:none;">Coming soon — project write-ups are in progress.</p>
+    <p class="more-note" id="more-note" style="display:none;">More projects coming soon.</p>
     <a class="view-all" href="projects.html">View all projects →</a>
-  </section>
+  </div></section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills" id="skills"><div class="wrap">
+    <div class="sec-head"><h2>What I work with</h2></div>
+    <div class="cols">
+      <div><h3>Design &amp; build</h3><ul><li>SolidWorks</li><li>Fusion 360</li><li>3D printing</li><li>Soldering</li></ul></div>
+      <div><h3 class="m">Embedded &amp; electronics</h3><ul><li>C / C++</li><li>Arduino</li><li>Raspberry Pi</li><li>NVIDIA Jetson</li><li>PLC</li></ul></div>
+      <div><h3 class="r">Software</h3><ul><li>Python</li><li>ROS</li><li>MATLAB</li><li>Linux</li><li>Git</li></ul></div>
+    </div>
+  </div></section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="sec-head"><h2>Contact</h2></div>
+    <a class="mail" href="mailto:congling.tang@duke.edu">congling.tang@duke.edu</a>
+    <div class="links">
+      <a href="https://github.com/Allen-ENGI" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/conglingtang/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div></section>
 
 </main>
 
-<footer class="wrap">
+<footer><div class="wrap">
   <p>Built with a plain HTML/CSS template · hosted on GitHub Pages</p>
-</footer>
+</div></footer>
 
 <script>
-
   /* ================================================================
-     HOME-PAGE PREVIEW — shows 2–3 of your best projects.
-     The full list is in projects.html (edit that file separately).
+     HOME-PAGE LIST — the first project shows as a wide card, the rest
+     as half-width cards. The full list is in projects.html (edit that
+     file separately and keep the two lists the same).
      ================================================================ */
   const projects = [
-  
-    // TO ADD A PROJECT: copy the block below, delete the "//" at the start of
-    // each line, and edit the text. "url" is the folder you made in Project/
-    // (keep the trailing slash). Put a comma between projects.
+
+    // TO ADD A PROJECT: copy a block, delete the "//" at the start of each line,
+    // and edit the text. Put a comma after each block.
+    //   url   = the folder you made inside Project/ (ends with /index.html)
+    //   image = a photo from that project's folder (optional — without it the
+    //           card gets a plain colored panel)
+    //   meta  = small line next to the tags (optional)
+    //   imagePosition = which part of the photo to keep when it is cropped (optional)
     //
     // {
-    //   title: "Your Project Title",
+    //   title: "Koopman",
     //   description: "One plain sentence about what it is.",
-    //   tags: ["Mechanical", "Firmware"],
-    //   url: "Project/your-folder-name/"
+    //   tags: ["Tag one", "Tag two"],
+    //   image: "Project/Koopman/images/photo.jpg",
+    //   meta: "Month 2026 · Solo",
+    //   url: "Project/Koopman/index.html"
     // },
-      {
+    // {
+    //   title: "Sumobo",
+    //   description: "One plain sentence about what it is.",
+    //   tags: ["Tag one", "Tag two"],
+    //   image: "Project/Sumobo/images/photo.jpg",
+    //   meta: "Month 2026 · Solo",
+    //   url: "Project/Sumobo/index.html"
+    // },
+
+    {
       title: "F.R.P.S.",
       description: "Enable a robot to plan safe, collision-aware motions in a changing workspace.",
-       tags: ["ROS", "MoveIt", "Computer Vision"],
-       url: "Project/FRPS/index.html"
-      },
-      {
+      tags: ["ROS", "MoveIt", "Computer Vision"],
+      image: "Project/FRPS/images/arm.jpg",
+      imagePosition: "50% 60%",
+      meta: "June 2026 · Team of 4",
+      url: "Project/FRPS/index.html"
+    },
+    {
       title: "Custom 3D Lidar Scanner",
       description: "Turn a cheap 2D Lidar into a 3D scanner with a custom mechanical design and firmware.",
-       tags: ["Mechanical", "Firmware", "Electronics"],
-       url: "Project/3Dlidar/index.html"
-      },
-      {
-      title: "Corne Keyboard",
-      description: "Soldering, assembling, and flashing firmware for a custom mechanical keyboard.",
-       tags: ["Mechanical", "Firmware", "Electronics"],
-       url: "Project/CorneKeyboard/index.html"
-      },
+      tags: ["Mechanical", "Firmware", "Electronics"],
+      image: "Project/3Dlidar/images/assemble.jpg",
+      meta: "July 2026 · Solo",
+      url: "Project/3Dlidar/index.html"
+    },
+   {
+      title: "Newton3 Robot",
+      description: "McMaster Univesity Advaned Sumobot Competition",
+      tags: ["Tag one", "Tag two"],
+      image: "Project/Sumobot/images/reward.jpg",
+      meta: "January 2024 · Team of 4",
+      url: "Project/Sumobot/index.html"
+    },
   ];
 
   const list = document.getElementById('project-list');
   const countEl = document.getElementById('project-count');
   const emptyNote = document.getElementById('empty-note');
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
-  countEl.textContent = projects.length ? String(projects.length).padStart(2, '0') + ' total' : '';
+  countEl.textContent = projects.length ? projects.length + (projects.length === 1 ? ' project' : ' projects') : '';
   if (!projects.length) emptyNote.style.display = 'block';
   if (projects.length) document.getElementById('more-note').style.display = 'block';
 
   projects.forEach((p, i) => {
     const el = p.url ? document.createElement('a') : document.createElement('div');
-    el.className = 'project';
+    // FIRST_BIG: the first card on the home page is wide; the rest are half-width
+    el.className = 'card ' + (i === 0 ? 'feature' : 'half') + (p.image ? '' : ' noimg');
     if (p.url) {
       el.href = p.url;
       // Only external links (https://...) open in a new tab; your own project pages open in the same tab
       if (/^https?:\/\//.test(p.url)) { el.target = '_blank'; el.rel = 'noopener'; }
     }
     el.innerHTML = `
-      <span class="index">${String(i + 1).padStart(2, '0')}</span>
-      <div class="body">
-        <h3>${p.title}</h3>
-        <p>${p.description}</p>
-        <div class="tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
-      </div>
-      <span class="go">${p.url ? 'View →' : ''}</span>
-    `;
+      ${p.image ? `<img src="${p.image}" alt="${esc(p.title)}" loading="lazy"${p.imagePosition ? ` style="object-position:${p.imagePosition}"` : ''}>` : ''}
+      ${p.url ? '<span class="go">↗</span>' : ''}
+      <div class="txt">
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.description)}</p>
+        <div class="meta">${p.meta ? `<b>${esc(p.meta)}</b>` : ''}${p.tags.map(t => `<span class="pill">${esc(t)}</span>`).join('')}</div>
+      </div>`;
     list.appendChild(el);
   });
 </script>
